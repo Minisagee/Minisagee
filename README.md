@@ -1,6 +1,6 @@
 ## Minisage Tech
 
-Small UK company building software and AI tools for small businesses. Site: [minisage.co.uk](https://www.minisage.co.uk)
+Private AI for companies, running on your own servers. Minisage Tech also builds website chat and compliance tools. Site: [minisage.co.uk](https://www.minisage.co.uk)
 
 ### Products
 
